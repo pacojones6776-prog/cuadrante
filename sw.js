@@ -1,4 +1,4 @@
-const CACHE='noche12-static-v14';
+const CACHE='noche12-static-v15';
 const ASSETS=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg','./icon-192.png?v=2','./icon-512.png?v=2','./apple-touch-icon.png?v=2'];
 const FB='https://www.gstatic.com/firebasejs/';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
